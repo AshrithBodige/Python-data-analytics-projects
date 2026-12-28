@@ -23,4 +23,4 @@ File: web_scraping_books.ipynb, books_scraped_data.csv
 - Cleaned price and rating, created chart and saved data to CSV
 
 ## Tools Used
-Python, Pandas (DataFrame, groupby, filtering, mean, value_counts)
+Python, Pandas (DataFrame, groupby, filtering, mean, value_counts), Requests, BeautifulSoup, Matplotlib, Jupyter Notebook
